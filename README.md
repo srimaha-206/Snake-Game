@@ -78,3 +78,6 @@ GitHub: [srimaha-206](https://github.com/srimaha-206)
 ---
 
 Thanks for checking out my project! 😊
+## Game Preview
+
+![Snake Game](screenshots/snake-game.png)
